@@ -24,3 +24,18 @@ def schema():
 @pytest.fixture
 def max_record_size():
     return 1024
+
+
+@pytest.fixture
+def tracked_source():
+    def create(records):
+        consumed = []
+
+        def generate():
+            for record in records:
+                consumed.append(record)
+                yield record
+
+        return generate(), consumed
+
+    return create
