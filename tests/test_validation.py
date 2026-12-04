@@ -1,7 +1,7 @@
 import pytest
 
-from libai.validation import validate_schema
-from libai.exceptions import SchemaValidationError
+from trickle.validation import validate_schema
+from trickle.exceptions import SchemaValidationError
 
 
 def test_valid_record():
