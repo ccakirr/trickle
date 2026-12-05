@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "trickle"
+name = "tricklepy"
 version = "0.1.0"
 description = "A lightweight library for memory-efficient data processing and AI model contracts."
 requires-python = ">=3.10"
