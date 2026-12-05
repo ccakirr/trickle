@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tricklepy"
-version = "0.1.0"
-description = "A lightweight library for memory-efficient data processing and AI model contracts."
+version = "0.1.1"
+description = "Memory-efficient JSONL streaming, composable data pipelines, and model-agnostic batch inference with zero runtime dependencies."
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = []
 
@@ -22,3 +23,9 @@ python_functions = ["test_*"]
 
 [project.scripts]
 trickle = "trickle.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ccakirr/trickle"
+Repository = "https://github.com/ccakirr/trickle"
+Documentation = "https://github.com/ccakirr/trickle#readme"
+Issues = "https://github.com/ccakirr/trickle/issues"
