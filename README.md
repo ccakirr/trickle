@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 ![Tests](https://img.shields.io/badge/tests-138%20passed-brightgreen?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/dependencies-0-blue?style=flat-square)
-![Release](https://img.shields.io/badge/release-v0.1.0-blue?style=flat-square)
+![Release](https://img.shields.io/badge/release-v0.1.1-blue?style=flat-square)
 
 Stream, validate, transform, and process large JSONL datasets without loading them entirely into memory.
 
