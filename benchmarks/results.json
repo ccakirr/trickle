@@ -1,0 +1,36 @@
+{
+    "environment": {
+        "python": "3.14.7",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "architecture": "arm64"
+    },
+    "results": [
+        {
+            "records": 100000,
+            "dataset_mib": 4.277761459350586,
+            "accepted": 80000,
+            "rejected": 20000,
+            "elapsed_seconds": 0.28463866699894425,
+            "records_per_second": 351322.61211851065,
+            "peak_memory_mib": 0.6593732833862305,
+            "batch_size": 32,
+            "max_record_size": 65536
+        },
+        {
+            "records": 1000000,
+            "dataset_mib": 43.58821678161621,
+            "accepted": 800000,
+            "rejected": 200000,
+            "elapsed_seconds": 2.6952746659953846,
+            "records_per_second": 371019.70074381743,
+            "peak_memory_mib": 0.7539777755737305,
+            "batch_size": 32,
+            "max_record_size": 65536
+        }
+    ],
+    "comparison": {
+        "dataset_scale": 10,
+        "memory_ratio": 1.1434763806347383,
+        "time_ratio": 9.469109360343447
+    }
+}
